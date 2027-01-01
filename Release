@@ -1,0 +1,16 @@
+Origin: STNZ ModZ
+Label: STNZ ModZ
+Suite: stable
+Version: 1.0
+Codename: stnz
+Architectures: iphoneos-arm64
+Components: main
+Description: Custom tweaks by STNZ ModZ
+MD5Sum:
+ 308609b5aa92d30c6fde5d681fa14527 698 Packages
+ 687e94442a9c939d354554e0639a5d45 458 Packages.gz
+ c0bd34ff9d28fe742dd1edcb03f3bcf0 517 Packages.bz2
+SHA256:
+ 977833b5dea5eab9f62d6d0a9c37ecb8f2a203a27326cd83acf612f1b1f693aa 698 Packages
+ ac5feab3eae0b51da03962406ef885bf7c4984032396d8af2d33963edede5398 458 Packages.gz
+ 09155bee20d238633b2139a4b9d36c0d06ce367f0a783b35c452a75b7f9c6436 517 Packages.bz2

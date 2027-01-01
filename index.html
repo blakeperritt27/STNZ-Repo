@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>STNZ ModZ — Repo</title>
+<style>
+  :root{color-scheme:dark}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+       background:#0d0f14;color:#e8eaf0;line-height:1.5}
+  .wrap{max-width:720px;margin:0 auto;padding:40px 22px 80px}
+  header{display:flex;align-items:center;gap:16px;margin-bottom:8px}
+  header img{width:64px;height:64px;border-radius:15px;background:#161a22}
+  h1{font-size:1.5rem;margin:0}
+  .sub{color:#8b93a7;font-size:.95rem;margin:2px 0 0}
+  .url{margin:26px 0 10px;padding:12px 14px;background:#161a22;border:1px solid #232838;
+       border-radius:10px;font-family:ui-monospace,Menlo,monospace;font-size:.9rem;word-break:break-all}
+  .btns{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 34px}
+  a.btn{display:inline-block;padding:11px 16px;border-radius:10px;text-decoration:none;
+        font-weight:600;font-size:.92rem;border:1px solid #2a3042;color:#e8eaf0;background:#1b2130}
+  a.btn.p{background:#3b82f6;border-color:#3b82f6;color:#fff}
+  h2{font-size:1rem;color:#aeb6c9;margin:30px 0 10px;letter-spacing:.02em;text-transform:uppercase}
+  .pkg{padding:16px;background:#12151d;border:1px solid #20263600;border:1px solid #202636;border-radius:12px;margin-bottom:12px}
+  .pkg h3{margin:0 0 4px;font-size:1.05rem}
+  .pkg p{margin:0;color:#8b93a7;font-size:.9rem}
+  footer{color:#5c6476;font-size:.8rem;margin-top:40px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <img src="CydiaIcon.png" alt="">
+    <div>
+      <h1>STNZ ModZ</h1>
+      <p class="sub">Custom tweaks, built in-house.</p>
+    </div>
+  </header>
+
+  <div class="url" id="repo">https://REPLACE-ME.github.io/stnz-repo/</div>
+  <div class="btns">
+    <a class="btn p" id="sileo" href="#">Add to Sileo</a>
+    <a class="btn" id="zebra" href="#">Add to Zebra</a>
+    <a class="btn" id="copy" href="#">Copy URL</a>
+  </div>
+
+  <h2>Packages</h2>
+  <div class="pkg">
+    <h3>STNZ Respring</h3>
+    <p>A Control Center toggle that resprings your device with one tap. Requires CCSupport.</p>
+  </div>
+
+  <footer>Hosted as a static APT repo. Add packages to <code>debs/</code> and re-run <code>build_repo.py</code>.</footer>
+</div>
+<script>
+  // Derive the live repo URL from wherever this page is served.
+  var base = location.href.replace(/index\.html?$/,'').replace(/[^/]*$/,'');
+  if(!base.endsWith('/')) base += '/';
+  document.getElementById('repo').textContent = base;
+  var host = base.replace(/^https?:\/\//,'');
+  document.getElementById('sileo').href = 'sileo://source/' + base;
+  document.getElementById('zebra').href = 'zbra://sources/add/' + base;
+  document.getElementById('copy').onclick = function(e){
+    e.preventDefault();
+    navigator.clipboard && navigator.clipboard.writeText(base);
+    this.textContent = 'Copied';
+  };
+</script>
+</body>
+</html>

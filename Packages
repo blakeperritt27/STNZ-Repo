@@ -1,0 +1,17 @@
+Package: com.stnz.respringmodule
+Name: Respring
+Version: 1.0.1
+Architecture: iphoneos-arm64
+Maintainer: alt3r 3go
+Author: alt3r 3go
+Section: Tweaks
+Depends: mobilesubstrate, com.opa334.ccsupport
+Description: A Control Center toggle that resprings your device with one tap. Built by STNZ ModZ.
+Depiction: https://blakeperritt27.github.io/stnz-repo/depictions/com.stnz.respringmodule.html
+Homepage: https://blakeperritt27.github.io/stnz-repo/
+Installed-Size: 88
+Filename: ./debs/com.stnz.respringmodule_1.0.1_iphoneos-arm64.deb
+Size: 7266
+MD5sum: ed01c605d10b7c5f2376fb11796e6a7a
+SHA1: 370b8314a2c59235a9fb9928ece696be85a4e427
+SHA256: e9c0e36277ccfac4219675b81bee5fe81b33fbb6b206de9ad60c908fe9ac9707
