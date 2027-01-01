@@ -6,12 +6,12 @@ Maintainer: alt3r 3go
 Author: alt3r 3go
 Section: Tweaks
 Depends: mobilesubstrate, com.opa334.ccsupport
-Description: A Control Center toggle that resprings your device with one tap. Built by STNZ ModZ.
+Description: A Control Center toggle that resprings your device with one tap. Part of STNZ Tweaks.
 Depiction: https://blakeperritt27.github.io/stnz-repo/depictions/com.stnz.respringmodule.html
 Homepage: https://blakeperritt27.github.io/stnz-repo/
 Installed-Size: 88
 Filename: ./debs/com.stnz.respringmodule_1.0.1_iphoneos-arm64.deb
 Size: 7266
-MD5sum: ed01c605d10b7c5f2376fb11796e6a7a
-SHA1: 370b8314a2c59235a9fb9928ece696be85a4e427
-SHA256: e9c0e36277ccfac4219675b81bee5fe81b33fbb6b206de9ad60c908fe9ac9707
+MD5sum: 65787538fee800735f0858b7ecc3bec2
+SHA1: 65c7821dd0c57d57a57b12d2225c4efad463bdd0
+SHA256: 6b03db405a51cdf58bb212508a4d2333777c1c4cece71d0b444ea76d4d3a5a75

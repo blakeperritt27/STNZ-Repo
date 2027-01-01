@@ -13,14 +13,14 @@ DEBS = os.path.join(ROOT, "debs")
 
 # ---- repo identity (edit these to taste) -------------------------------
 RELEASE_META = {
-    "Origin": "STNZ ModZ",
-    "Label": "STNZ ModZ",
+    "Origin": "STNZ Tweaks",
+    "Label": "STNZ Tweaks",
     "Suite": "stable",
     "Version": "1.0",
     "Codename": "stnz",
     "Architectures": "iphoneos-arm64",
     "Components": "main",
-    "Description": "Custom tweaks by STNZ ModZ",
+    "Description": "Custom tweaks by alt3r 3go",
 }
 # ------------------------------------------------------------------------
 
