@@ -1,19 +1,20 @@
-Package: com.noisyflake.shylabels
-Name: Shy Labels
-Version: 1.1.1
+Package: com.stnz.hidelabels
+Name: Hide Labels
+Version: 1.0.0
 Architecture: iphoneos-arm64
-Maintainer: NoisyFlake
-Author: NoisyFlake
+Maintainer: alt3r 3go
+Author: alt3r 3go
 Section: Tweaks
 Depends: mobilesubstrate
-Description: Hide app labels when not scrolling
-Depiction: https://apt.noisyflake.com/depictions/index.html?id=com.noisyflake.shylabels
-Installed-Size: 204
-Filename: ./debs/com.noisyflake.shylabels_1.1.1_iphoneos-arm64.deb
-Size: 23584
-MD5sum: 33987cdd9debd5650ff38f419cfac003
-SHA1: 1c322e9085dbfbc3376b8616601f362ea8e943af
-SHA256: d85712fd311a1bc95accd5c50bdf8ee71a96bc5a857778ee1eb2b5a1be02e9ee
+Description: Hides Home Screen app icon labels for a cleaner look. Part of STNZ Tweaks.
+Depiction: https://blakeperritt27.github.io/STNZ-Repo/depictions/com.stnz.hidelabels.html
+Homepage: https://blakeperritt27.github.io/STNZ-Repo/
+Installed-Size: 88
+Filename: ./debs/com.stnz.hidelabels_1.0.0_iphoneos-arm64.deb
+Size: 2374
+MD5sum: 965d2ce11e7f6398aa95813b4190e5a7
+SHA1: 108743305750bc681f1b7633275cf5e275c537e2
+SHA256: 5d313b8a4a8953c8b047f730003748c13aa3856946894a63411440a7b0a38ef2
 
 Package: com.stnz.respringmodule
 Name: Respring
