@@ -54,18 +54,18 @@ SHA256: f36456f42ff6733b37532a16cbe3c50c8a202104d798fe60628d410079f0dd41
 
 Package: com.stnz.versionbypass
 Name: Version Bypass
-Version: 1.0.2
+Version: 1.0.3
 Architecture: iphoneos-arm64
 Maintainer: alt3r 3go
 Author: alt3r 3go
 Section: Tweaks
 Depends: mobilesubstrate
-Description: Spoofs the iOS version reported to Apple's store so firmware-gated apps ("Requires iOS 16") show a working download button on older iOS. Hooks the App Store app and the store daemons. Technique credit: AppStoreTroller by Mineek. Part of STNZ Tweaks.
+Description: Lets firmware-gated apps ("Requires iOS 16") download on older iOS by spoofing the reported iOS version to both the store server (User-Agent) and the App Store app's own on-device version check. Technique credit: AppStoreTroller by Mineek. Part of STNZ Tweaks.
 Depiction: https://blakeperritt27.github.io/STNZ-Repo/depictions/com.stnz.versionbypass.html
 Homepage: https://blakeperritt27.github.io/STNZ-Repo/
 Installed-Size: 88
-Filename: ./debs/com.stnz.versionbypass_1.0.2_iphoneos-arm64.deb
-Size: 3452
-MD5sum: fba2f706b7b6a9105340a7bd65c0f089
-SHA1: 505735f06089d76b0e3740f6b446c4b4b72fccf6
-SHA256: fbdf70435fadcef0e3dacbcaf9bc512831224e634b28f44117c9690d0575a4e6
+Filename: ./debs/com.stnz.versionbypass_1.0.3_iphoneos-arm64.deb
+Size: 3596
+MD5sum: a4257b603c5d1ba90b066d00e71c7285
+SHA1: 45c0670462a218cc62c391724e644211ee02b78f
+SHA256: bfe5df13cd993d998a1c4da3f2c94c32d3ea4895187add92024ce2685335136f
