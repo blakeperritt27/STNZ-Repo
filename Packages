@@ -1,6 +1,6 @@
 Package: com.stnz.hidelabels
-Name: Hide Labels
-Version: 1.1.0
+Name: Shy Labels
+Version: 1.1.1
 Architecture: iphoneos-arm64
 Maintainer: alt3r 3go
 Author: alt3r 3go
@@ -10,11 +10,11 @@ Description: Fades Home Screen app icon labels a moment after you stop scrolling
 Depiction: https://blakeperritt27.github.io/STNZ-Repo/depictions/com.stnz.hidelabels.html
 Homepage: https://blakeperritt27.github.io/STNZ-Repo/
 Installed-Size: 184
-Filename: ./debs/com.stnz.hidelabels_1.1.0_iphoneos-arm64.deb
-Size: 7728
-MD5sum: 94f5e14ebc2f77cfcf89568a7c193106
-SHA1: e5dd105bb717b27132bbdcdc94aa087eb5c25b76
-SHA256: df821a34e13485573cbc63cf4d042b783d91ae24036a677837523d2ce8667863
+Filename: ./debs/com.stnz.hidelabels_1.1.1_iphoneos-arm64.deb
+Size: 7730
+MD5sum: 06734308c2a61365763c294875fc10ff
+SHA1: f4d0cd3f9107e85aeda02ae3d9fcd8a03ecaae5d
+SHA256: 834f3d8d647c5a98883af60b17e2d6d24755e5bb7a7299257745b275cb847e0e
 
 Package: com.stnz.pagedots
 Name: Page Dots
