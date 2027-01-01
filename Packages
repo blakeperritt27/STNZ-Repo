@@ -1,20 +1,38 @@
 Package: com.stnz.hidelabels
 Name: Hide Labels
+Version: 1.1.0
+Architecture: iphoneos-arm64
+Maintainer: alt3r 3go
+Author: alt3r 3go
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Description: Fades Home Screen app icon labels a moment after you stop scrolling. Enable toggle + adjustable hide delay in Settings. Based on Shy Labels by NoisyFlake (MIT). Part of STNZ Tweaks.
+Depiction: https://blakeperritt27.github.io/STNZ-Repo/depictions/com.stnz.hidelabels.html
+Homepage: https://blakeperritt27.github.io/STNZ-Repo/
+Installed-Size: 184
+Filename: ./debs/com.stnz.hidelabels_1.1.0_iphoneos-arm64.deb
+Size: 7728
+MD5sum: 94f5e14ebc2f77cfcf89568a7c193106
+SHA1: e5dd105bb717b27132bbdcdc94aa087eb5c25b76
+SHA256: df821a34e13485573cbc63cf4d042b783d91ae24036a677837523d2ce8667863
+
+Package: com.stnz.pagedots
+Name: Page Dots
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Maintainer: alt3r 3go
 Author: alt3r 3go
 Section: Tweaks
-Depends: mobilesubstrate
-Description: Hides Home Screen app icon labels for a cleaner look. Part of STNZ Tweaks.
-Depiction: https://blakeperritt27.github.io/STNZ-Repo/depictions/com.stnz.hidelabels.html
+Depends: mobilesubstrate, preferenceloader
+Description: Fades the Home Screen page dots a moment after you stop scrolling. Matches Hide Labels at a 0.5s base. Enable toggle + adjustable hide delay in Settings. Part of STNZ Tweaks.
+Depiction: https://blakeperritt27.github.io/STNZ-Repo/depictions/com.stnz.pagedots.html
 Homepage: https://blakeperritt27.github.io/STNZ-Repo/
-Installed-Size: 88
-Filename: ./debs/com.stnz.hidelabels_1.0.0_iphoneos-arm64.deb
-Size: 2374
-MD5sum: 965d2ce11e7f6398aa95813b4190e5a7
-SHA1: 108743305750bc681f1b7633275cf5e275c537e2
-SHA256: 5d313b8a4a8953c8b047f730003748c13aa3856946894a63411440a7b0a38ef2
+Installed-Size: 184
+Filename: ./debs/com.stnz.pagedots_1.0.0_iphoneos-arm64.deb
+Size: 7636
+MD5sum: dc75a6f390c03f4a7e7f3dcde2aa0e9a
+SHA1: cbf132de196a3e95ca1128c6de2a149289eb5b4b
+SHA256: a3493d8be79e36dc4545f8bd9c748c33acf7a182a0b88c46d58d82bb635f5492
 
 Package: com.stnz.respringmodule
 Name: Respring
